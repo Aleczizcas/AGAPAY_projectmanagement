@@ -1,0 +1,4 @@
+# AGAPAY — incident photo storage.
+# Photos are never served directly; they are streamed by view_photo.php
+# after an authenticated session and role check.
+Require all denied
